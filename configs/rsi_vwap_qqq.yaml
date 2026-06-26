@@ -1,0 +1,15 @@
+# Example preset: run the rsi_vwap strategy on QQQ over the last 90 days.
+# Usage:  bt run --config configs/rsi_vwap_qqq.yaml
+# Any field here can be overridden on the command line (CLI wins over YAML).
+
+strategy: rsi_vwap
+ticker: QQQ
+interval: 5m
+days: 90
+sessions: [day]
+fees: 0.0005
+capital: 10000
+params:
+  rsi_period: 14
+  oversold: 30
+  exit_level: 50

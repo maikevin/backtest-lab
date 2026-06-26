@@ -1,0 +1,15 @@
+.venv/
+cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Local planning artifacts — kept locally, not part of the public repo or Pages site
+docs/superpowers/
+docs/milestones/
+
+# Pre-refactor outputs (superseded by the generated docs/ site) — keep out of the public repo
+exports/
+experiments/*.html
