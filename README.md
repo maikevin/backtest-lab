@@ -33,8 +33,8 @@ turn them negative.
 The dashboard also runs a **daily** leaderboard (classic SMA-cross, RSI
 mean-reversion, Bollinger-breakout, and buy & hold on ~12 years of daily SPY),
 so you can compare the intraday and long-horizon stories side by side.
-**[▶ Browse the full dashboard](docs/index.html)** (per-strategy equity curves +
-trade logs; enable GitHub Pages on `/docs` to publish it live).
+**[▶ Browse the live dashboard](https://maikevin.github.io/backtest-lab/)**
+(per-strategy equity curves + trade logs).
 
 ## Quickstart
 
